@@ -7,7 +7,7 @@ It costs $6,699.00 on e-bay (buy now offer) on November 17, 2010.
 In the US I can buy
 [Peugeot Partner](http://www.alibaba.com/product-free/109200371/Peugeot_Partner.html)
 for the same price.
-In Ukraine where i live both items cost a half higher.
+In Ukraine where i live both are 1/2 times more expensive.
 For that money i'll get beautiful device to practice at home and no service centers available  within 400Km radius. Weird.
 
 Another cycle, getting out of it just below.  
