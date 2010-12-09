@@ -105,4 +105,4 @@ bill of materials:
 
 sum: 97.25$
 
-Looks like we can buy any Mac computer with Logic and any sample package for the change. Have fun!
+Looks like we can buy any MacOS computer with Logic and any sample package for the change. Have fun!
