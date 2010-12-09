@@ -3,8 +3,8 @@ I like to play accordion & have a dog. People say dogs are singing with
 
 [THIS IS IT.](http://www.roland.com/products/en/FR-7/)  
 It plays to headphones, produces MIDI output, etc. etc.
-It costs $6,699.00 on e-bay (buy now offer) as of 17 of November 2010.
-In US I can buy
+It costs $6,699.00 on e-bay (buy now offer) on November 17, 2010.
+In the US I can buy
 [Peugeot Partner](http://www.alibaba.com/product-free/109200371/Peugeot_Partner.html)
 for the same price.
 In Ukraine where i live both items cost a half higher.
