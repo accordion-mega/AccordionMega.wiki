@@ -42,7 +42,7 @@ it have to be
 * fast
 * cheap
 * chorded (allow pressing of any button combination)
-* fit inside old accordion.
+* fit inside an old accordion.
 
 candidates are:
   
