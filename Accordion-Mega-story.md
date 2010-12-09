@@ -52,5 +52,57 @@ candidates are:
 * hall  sensors: cheap? no way
 * optointerruptors: yes, read below
 
+Since optointerruptor is a pair of diode and phototransitor we have to light up every diode one by one & get the value from pulled-up input arduino pin. For me it's logical to combine diodes not to octaves (by 12) but to bytes (by 8) to read the result faster. No debouncing required. Looks like a dream, huh?  
 
-notes:
+[Left hand schematics](/path/to/image.png) 
+[Right hand schematics](/path/to/image.png) 
+
+Output transistor may be pulled up to +5v by external resistor, but we know how to turn on internal pull-up resistors in Atmega chip, so, keeping things simple.
+
+As you see in schematics I don't want to scan every button of left hand. Accordion does not, it has [patented](/path_to_image) hardware encoder, it is already producing the feeling of button pressed, already opens up needed vents, and, there are 24 vents only, not 120. This gives us a chance to scan keys fast enough and reduce number of wires & power requirements.
+
+Some constructing, some sawing, some etching, some soldering. Both hands are equiped with optointerruptors now:
+
+[Left hand photo](/path/to/image.png) 
+[Right hand photo](/path/to/image.png) 
+
+3.keyboard **Solved**
+
+4.air pressure.  
+
+[BMP085 – digital barometric pressure sensor](http://www.bosch-sensortec.com/content/language1/html/3477.htm) just does it. [This page](http://interactive-matter.org/2009/12/arduino-barometric-pressure-sensor-bmp085/) describes everything you need.  
+
+4.**Solved**
+
+
+5.send MIDI message.  
+
+3 bytes MIDI message is easy to send:  
+
+     Serial.print(midi_cmd, BYTE);
+     Serial.print(notes_number, BYTE);
+     Serial.print(midi_vel, BYTE);
+
+but not so easy to recieve.  Something have to tell computer these 3 bytes are MIDI and route it to synthesizer or sampler you use. Of course we can turn off debug, leave MIDI the only bytes on serial connection and route that to sampler somehow. I want to keep the debug connection clean and use different port for MIDI data.  [MIDI tutorial](http://arduino.cc/en/Tutorial/Midi) is easy & helpful, but I don't have MIDI-USB dongle and don't want to buy one. At least now.  So, i propose to connect something like [BTM-112](http://www.rayson.com/product/wireless/btm11x.html) to spare serial port of arduino to transfer MIDI data and make instrument wireless.  
+For me it worked out of the box, spent some time to find its AT command set and figure out how to speed it up.  115Kb/sec is more then needed in this case.  
+Now most tricky part. We have to tell computer that this exact serial line transmits MIDI data to play. Windows users luckily do have [Roland Serial Midi driver](http://www.roland.com/products/en/_support/dld.cfm?PRODUCT=SK-500) which may work. I'm MacOS user and not found anything suitable to just feed ready-made bytes from serial line to IAC driver of CoreMIDI sybsystem.  [Serial_MIDI_Converter](http://www.spikenzielabs.com/SpikenzieLabs/Serial_MIDI.html) works, but it is a bad joke to start Java for such easy task.  
+Finally i had to write my own 4Kb utility to do that, you will find it [here](https://github.com/accordion-mega/AccordionMega/tree/master/rtmidi/rtmidi-1.0.11/echo_tests), it is based on rtmidi package and will work in any OS.
+
+5.**Solved**
+
+After programming arduino with [firmware](https://github.com/accordion-mega/AccordionMega) we have 41/120 wireless MIDI accordion.  
+Roland, you lost one more customer ;)
+
+bill of materials:
+
+* old accordion  free
+* ArduinoMega from e-bay.   30$
+* BMP085 13$
+* optointerruptors BPI-470-T51  65x0.2$ = 13$
+* WH0802A-NGG-CT 3.75$
+* 5x1.2v NI-MH cells 22.50$
+* phone 6pin connectors, wires, usb connectors, etc.  ~15$
+
+sum: 97.25$
+
+Have fun!
