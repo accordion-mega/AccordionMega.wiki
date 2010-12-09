@@ -1,6 +1,5 @@
 I like to play accordion & have a dog. People say dogs are singing with 
-http://en.wikipedia.org/wiki/Free_reed_aerophone
-[[squeezeboxes]] and some people find it funny. Not for me. I know that my pet hears note  harmonics much better then me & suffers from high pitches very much. So, no real practice at home just because of humanity. That sucks. I like to play accordion. Programmers see cycle here. Let's get out of it.
+[squeezeboxes] (http://en.wikipedia.org/wiki/Free_reed_aerophone) and some people find it funny. Not for me. I know that my pet hears note  harmonics much better then me & suffers from high pitches very much. So, no real practice at home just because of humanity. That sucks. I like to play accordion. Programmers see cycle here. Let's get out of it.
 http://www.roland.com/products/en/FR-7/
 THIS IS IT.
 It plays to headphones, produces MIDI output, etc. etc.
