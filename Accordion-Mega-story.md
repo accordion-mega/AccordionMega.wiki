@@ -63,7 +63,7 @@ As you see in schematics I don't want to scan every button of left hand. Accordi
 
 Some constructing, some sawing, some etching, some soldering. Both hands are equiped with optointerruptors now:
 
-[Left hand photo](/path/to/image.png) 
+[Left hand photo](http://dimon.shopopalo.com/arduino/left_hand_24.jpg) 
 [Right hand photo](/path/to/image.png) 
 
 3.keyboard **Solved**
