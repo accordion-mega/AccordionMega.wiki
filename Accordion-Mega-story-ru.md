@@ -58,8 +58,7 @@
 
 Так, как оптопрерыватель это пара диод/фототранзистор нам надо зажечь каждый диод по одному и считать ноль/единицу с входа arduino. Мне кажется логичным обьеднять диоды не в октавы по 12, а в байты (по 8) и читать целый байт за команду. Кстати, такие клавиши не звенят совсем, ну ведь мечта, правда?
 
-[Left hand schematics](/path/to/image.png) 
-[Right hand schematics](/path/to/image.png) 
+[Schematics](http://dimon.shopopalo.com/arduino/keys_accordion.png) 
 
 
 По-хорошему выходной транзистор надо подпереть на +5в внешним резистором, но мы умеем это делать внутренними резисторами  Atmega и не паяем лишнего.
@@ -70,7 +69,7 @@
 Немного конструируем, пилим, травим, паяем.  Обе руки с оптопрерывателями:
 
 [Left hand photo](http://dimon.shopopalo.com/arduino/left_hand_24.jpg) 
-[Right hand photo](/path/to/image.png) 
+[Right hand photo](http://dimon.shopopalo.com/arduino/right_hand_41.jpg) 
 
 3.клавиатура **Готова**
 
