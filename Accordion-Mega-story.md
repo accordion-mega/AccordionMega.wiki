@@ -54,8 +54,7 @@ candidates are:
 
 Since optointerruptor is a pair of diode and phototransitor we have to light up every diode one by one & get the value from pulled-up input arduino pin. For me it's logical to combine diodes not to octaves (by 12) but to bytes (by 8) to read the result faster. No debouncing required. Looks like a dream, huh?  
 
-[Left hand schematics](/path/to/image.png) 
-[Right hand schematics](/path/to/image.png) 
+[Schematics](http://dimon.shopopalo.com/arduino/keys_accordion.png) 
 
 Output transistor may be pulled up to +5v by external resistor, but we know how to turn on internal pull-up resistors in Atmega chip, so, keeping things simple.
 
