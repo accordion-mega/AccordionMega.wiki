@@ -59,12 +59,12 @@ Since optointerruptor is a pair of diode and phototransitor we have to light up 
 
 Output transistor may be pulled up to +5v by external resistor, but we know how to turn on internal pull-up resistors in Atmega chip, so, keeping things simple.
 
-As you see in schematics I don't want to scan every button of left hand. Accordion does not, it has [patented](/path_to_image) hardware encoder, it is already producing the feeling of button pressed, already opens up necessary vents, and, there are 24 vents only, not 120. This gives us a chance to scan keys fast enough and reduce number of wires & power requirements.
+As you see in schematics I don't want to scan every button of left hand. Accordion does not, it has [patented](/http://dimon.shopopalo.com/arduino/us_patent.jpg) hardware [encoder](http://dimon.shopopalo.com/arduino/encoder.jpg), it is already producing the feeling of button pressed, already opens up necessary vents, and, there are 24 vents only, not 120. This gives us a chance to scan keys fast enough and reduce number of wires & power requirements.
 
 Some constructing, some sawing, some etching, some soldering. Both hands are equiped with optointerruptors now:
 
 [Left hand photo](http://dimon.shopopalo.com/arduino/left_hand_24.jpg) 
-[Right hand photo](/path/to/image.png) 
+[Right hand photo](http://dimon.shopopalo.com/arduino/right_hand_41.jpg) 
 
 3.keyboard **Solved**
 
