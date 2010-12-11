@@ -25,8 +25,8 @@ Googling a bit, microcontrollers, robots, hurray
 [MIDI Chromatic Button Accordion (CBA)](http://tomscarff.110mb.com/midi_chromatic_button_accordion/midi_chromatic_button_accordion.htm)
 and costs 75 euro. Nice try, Tom, however for a pre-programmed device,  price is too high. Soldering 120 reed switches for the left hand & 41 for the right will give me much soldering experience and quite dumb device. It will produce notes without  feel, being closed for further development. No, thanks. But thanks for informative site, really!  
 
-Another hobbyst, [Mike Szczys](http://hackaday.com/2009/12/28/moolodeon-electric-accordion/)
-with impressive youtube video. It works, huh? No source code. You will not have a chance even to make a copy of that toy. Thanks anyway, Mike, you proved we can do it.  
+Another article of [Mike Szczys](http://hackaday.com/2009/12/28/moolodeon-electric-accordion/)
+with impressive youtube video. Instrument developed by [Lee](http://www.conjurer.plus.com/bassmaker/moolodeon.html). It works, huh? No source code. You will not have a chance even to make a copy of that toy. Thanks anyway, Mike & Lee, you proved we can do it.  
 
 So, [arduino](http://www.arduino.cc/).
 As of 2010 this project looks slightly outdated, but, who cares. It has descent hardware (comparing with Sinclair 48K i had long time ago), some IDE, lots of libraries and ready-made projects.  
