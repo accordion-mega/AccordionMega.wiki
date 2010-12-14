@@ -107,3 +107,5 @@ sum: 97.25$
 Looks like we can buy any MacOS computer with Logic and any sample package for the change. Have fun!
 
 [Useful readings](https://github.com/accordion-mega/AccordionMega/wiki/Accordion-Mega-readings)
+
+With some mods in code & schematics this project can be made with arduino Nano or Fio. Firmware (at least in 2010) is not larger then 16Kb  so any >Atmel168 can be used.
