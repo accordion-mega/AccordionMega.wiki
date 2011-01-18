@@ -106,7 +106,7 @@ sum: 97.25$
 
 Looks like we can buy any MacOS computer with Logic and any sample package for the change. Have fun!
 
-[Youtube video included](http://www.youtube.com/v/R-V0KObnzks)
+[Youtube video included](http://www.youtube.com/watch?v=R-V0KObnzks)
 
 
 [Useful readings](https://github.com/accordion-mega/AccordionMega/wiki/Accordion-Mega-readings)
