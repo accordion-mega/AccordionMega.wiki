@@ -113,5 +113,6 @@
 
 Похоже, что на разницу в цене вы можете купить любой компьютер под MacOS, полный Logic и пару дисков фирменных сэмплов. Удачи!
 
+[Посмотреть](http://www.youtube.com/watch?v=R-V0KObnzks)
 
 [Почитать](https://github.com/accordion-mega/AccordionMega/wiki/Accordion-Mega-readings)
