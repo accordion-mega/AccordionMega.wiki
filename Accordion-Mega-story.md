@@ -114,3 +114,5 @@ Looks like we can buy any MacOS computer with Logic and any sample package for t
 With some mods in code & schematics this project can be made with arduino Nano or Fio. Firmware (at least in 2010) is not larger then 16Kb  so any >Atmel168 can be used. Some day i'll make MIDI concertina with it.
 
 PS. send me a link to list here if you found this project useful.
+
+[N9YTY note - One small change to be more compatible with most MIDI accordion implementations. The left side is not really 24 notes, but two sets of 12 notes, each set should be sent on a different MIDI channel. Typically MIDI channel 1 (and sometimes 4 as well) is the right hand, MIDI channel 2 is the 12-note range of the chords and MIDI channel 3 is the 12-note range of the Bass notes. Hopefully this would be fairly easy to fix in the firmware, but you would need one more scan range instead of 8x3 it would be 8x4 with two sets only having 4 notes.]
