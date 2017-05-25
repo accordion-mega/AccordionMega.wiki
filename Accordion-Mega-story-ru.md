@@ -117,7 +117,7 @@
 
 [Почитать](https://github.com/accordion-mega/AccordionMega/wiki/Accordion-Mega-readings)
 
-[Проект жив!]  25.May.2017:
+ПРОЕКТ ЖИВ!  25.May.2017:
 
 [Jason Bugeja] (https://github.com/JasonBugeja)
 
