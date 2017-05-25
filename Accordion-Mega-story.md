@@ -116,8 +116,11 @@ With some mods in code & schematics this project can be made with arduino Nano o
 PS. send me a link to list here if you found this project useful.
 
 SUCCESS STORIES by 25.May.2017:
+
 [Jason Bugeja] (https://github.com/JasonBugeja)
+
 [Brendan Vavra] (https://github.com/bvavra/MIDI_Accordion)
+
 
 [N9YTY note - One small change to be more compatible with most MIDI accordion implementations. The left side is not really 24 notes, but two sets of 12 notes, each set should be sent on a different MIDI channel. Typically MIDI channel 1 (and sometimes 4 as well) is the right hand, MIDI channel 2 is the 12-note range of the chords and MIDI channel 3 is the 12-note range of the Bass notes. Hopefully this would be fairly easy to fix in the firmware by paying attention to which set of covers were for chords and bass and setting channel appropriately.]
 
