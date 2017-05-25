@@ -116,3 +116,9 @@
 [Посмотреть](http://www.youtube.com/watch?v=R-V0KObnzks)
 
 [Почитать](https://github.com/accordion-mega/AccordionMega/wiki/Accordion-Mega-readings)
+
+[Проект жив!]  25.May.2017:
+
+[Jason Bugeja] (https://github.com/JasonBugeja)
+
+[Brendan Vavra] (https://github.com/bvavra/MIDI_Accordion)
